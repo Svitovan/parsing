@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Google Page 1 – Organic Results Extractor</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <p class="eyebrow">Google Organic Search</p>
+      <h1>Google Page 1 Extractor</h1>
+      <p class="subtitle">
+        Enter a keyword phrase and download only organic search results in a structured JSON or CSV format.
+      </p>
+    </header>
+
+    <section class="search-card">
+      <form id="search-form" class="search-form" novalidate>
+        <label class="sr-only" for="query-input">Keyword phrase</label>
+        <input
+          id="query-input"
+          name="q"
+          type="text"
+          maxlength="200"
+          placeholder="e.g. web application development"
+          autocomplete="off"
+          required
+        />
+        <button id="submit-btn" type="submit">Search</button>
+      </form>
+      <p id="status-message" class="status-message" role="status" aria-live="polite" hidden></p>
+    </section>
+
+    <section id="results-section" class="results-section" hidden>
+      <div class="results-toolbar">
+        <div>
+          <h2>Organic Search Results</h2>
+          <p id="results-meta" class="results-meta"></p>
+        </div>
+        <div class="download-actions">
+          <button id="download-json-btn" type="button" class="btn-primary">Download JSON</button>
+          <button id="download-csv-btn" type="button" class="btn-secondary">Download CSV</button>
+        </div>
+      </div>
+
+      <ol id="results-list" class="results-list"></ol>
+
+      <details class="raw-preview">
+        <summary>Raw JSON Preview</summary>
+        <pre id="json-preview"></pre>
+      </details>
+    </section>
+  </main>
+
+  <script src="/app.js" defer></script>
+</body>
+</html>
