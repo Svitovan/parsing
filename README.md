@@ -33,7 +33,7 @@ Uses the lightweight `node:24-alpine` `dev` stage (`npm run dev` with live-reloa
 
 1. Push this repository to GitHub (without `.env`).
 2. In [Render](https://render.com), choose **New + -> Blueprint** (or **Web Service**) and connect the repository.
-3. Render automatically reads `render.yaml` (`npm ci && npm run build` -> `npm start`, health check `/health`).
+3. Render automatically reads `render.yaml` (`npm ci --include=dev && npm run build` -> `npm start`, health check `/health`).
 4. Set your API key (e.g. `SERPER_API_KEY`) in the service **Environment** settings.
 5. Once deployed, test `https://<your-service>.onrender.com`. *(Note: Free Render services spin down after 15 minutes of inactivity and take ~30–50s on the first wake-up request.)*
 

@@ -3,12 +3,14 @@ services:
     name: google-organic-serp-extractor
     runtime: node
     plan: free
-    buildCommand: npm ci && npm run build
+    buildCommand: npm ci --include=dev && npm run build
     startCommand: npm start
     healthCheckPath: /health
     envVars:
       - key: NODE_ENV
         value: production
+      - key: NODE_VERSION
+        value: "22"
       - key: GOOGLE_HL
         value: en
       - key: GOOGLE_GL
